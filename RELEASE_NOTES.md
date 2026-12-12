@@ -1,27 +1,34 @@
-## ZYX v1.3.0
+## LYNE v1.4.0
+
+This is a major native update. Install it as a new build over the previous release; your account and cloud library remain with the existing backend.
 
 ### New
-- **Liquid glass.** A new glass type, Liquid (iOS). On iOS 26 and later the dock, mini player and floating buttons use Apple's real Liquid Glass. Cards use refracting glass that bends the background behind them, with a choice of looks (Like iOS, Clean, Crystal, Droplet, Glow, Frosted, Smoky, Mist, Thin). Other phones use the chosen look everywhere. Liquid is the new default; Frosted and Neon are still there.
-- **Music rooms.** Listen together: create a public or private room, share its code, and everyone follows the host's player, with live chat and reactions.
-- **Sleep timer.** Fade out and pause after a set time, or stop at the end of the song. Open it from the song menu or the sound sheet.
-- **Share playlists.** Send a playlist as a link that opens straight in ZYX. Import from YouTube Music (up to 1000 songs).
-- **App icons.** Pick from 26 app icons in Settings (Blue is the new default).
-- **Donations page.** Funding progress, milestones, top supporters and a public statement on the Support screen, plus a Donate button on Home.
-- **Button shape.** Theme Studio lets you choose square or round buttons.
+- **Dot and Material styles.** Two lighter themes with their own light and dark modes, designed to run smoothly without heavy blur.
+- **Redesigned app.** Home, Library, Feed, Search, Settings, playlist and artist pages, account panel, and Notifications have been rebuilt.
+- **My Collection.** Save songs and playlists as cards on an interactive globe, synced with your account.
+- **Your Museum.** Browse a calendar of your listening history, with each day's cover art.
+- **Alex.** A reactive home-screen mascot with playlist suggestions and listening streaks.
+- **Live rooms.** Listen together with chat, lyrics, queue, room covers, and a redesigned room view.
+- **Friend codes.** Find and add friends by code or QR, and manage your username from Edit Profile.
+- **More app icons.** Choose from a collection of alternate icons in Settings.
+- **Landscape layouts.** Key screens adapt to a two-column layout when the phone is turned sideways.
+- **Notifications.** Follows, reposts, comments, and live rooms in one place.
+- **Improved onboarding.** A refreshed first-run flow with language selection and username or email sign-in.
+- **Local trends.** Discover music from your country's weekly chart, with a global fallback.
+- **Photo and video backgrounds.** Choose backgrounds from your camera, Photos, or Files.
 
 ### Better
-- New Home: the greeting with a Donate button, and one floating Live / Song / Feed bar you can tap or swipe.
-- Community posts look like tickets, and comments open in a popup.
-- Library: a cleaner toolbar with a Live button, and changing the layout keeps your scroll position.
-- Playlists: play button on the left, A–Z sort (remembered per playlist), download and shuffle on the right.
-- Edit Home and Listening stats moved into Settings.
-- A smoother feel everywhere: one press animation across the app, swipe back that keeps your finger's speed, and sliders and sheets that follow your finger.
-- Sound sheet: 8D switch and a stepped speed slider. Quickly switching 8D or speed no longer crackles.
-- Lock screen: the next songs are ready sooner.
-- Spotify import handles long playlists better, keeps repeated songs and waits when Spotify asks it to slow down.
+- Audio controls are organized into tiles for 8D audio, sleep timer, playback speed, and audio output.
+- Search opens on a discovery page with personalized, hot, and recent results.
+- Feed posts have clearer artwork and interactions, including double-tap to like.
+- Autoplay filters out non-music results and can continue from a top search result.
+- Popups, sheets, and menus use lighter surfaces, with smoother scrolling and consistent motion.
+- Accessibility settings have clearer fallbacks for reduced transparency and increased contrast.
 
 ### Fixed
-- Pop shadows no longer stay on buttons after switching to a glass theme.
-- Settings rows no longer squeeze titles into one letter per line.
-- A sleep timer that ran out while paused no longer pauses the song when you press play.
-- Seeking on the vinyl bar no longer jumps back to 0:00.
+- Google sign-in no longer loops back to the sign-in screen.
+- Forgot-password flow can find the account again.
+- My Collection restores after reinstalling.
+- Playback controls recover correctly after an app update.
+- Switching tabs no longer unnecessarily rebuilds Home.
+- Albums that previously failed to open can now open through their playlist.
