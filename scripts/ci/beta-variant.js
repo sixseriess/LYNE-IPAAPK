@@ -1,5 +1,6 @@
 // CI on the beta branch: create a separately installable LYNE Beta app.
 // Keep version 1.4.0 while using a separate bundle ID, scheme, and beta update channel.
+// Native assets and package identifiers are prepared before the iOS and Android CI builds.
 const fs = require('fs');
 const VERSION = '1.4.0';
 const j = JSON.parse(fs.readFileSync('app.json', 'utf8'));
