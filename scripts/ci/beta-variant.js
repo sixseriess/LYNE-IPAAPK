@@ -1,5 +1,5 @@
-// CI (nhánh beta): biến app thành "ZYX Beta" — app riêng cài song song với bản ổn định.
-// Đổi tên, mã gói (.beta), scheme, icon có nhãn BETA, phiên bản/runtime beta và kênh cập nhật "beta".
+// CI on the beta branch: create a separately installable LYNE Beta app.
+// Keep version 1.4.0 while using a separate bundle ID, scheme, and beta update channel.
 const fs = require('fs');
 const VERSION = '1.4.0';
 const j = JSON.parse(fs.readFileSync('app.json', 'utf8'));
