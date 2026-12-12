@@ -70,7 +70,7 @@ You'll need Node.js 22. iOS builds need a Mac with Xcode; Android builds need JD
 
 ```bash
 git clone https://github.com/sixseriess/LYNE-IPAAPK.git
-cd lyne
+cd LYNE-IPAAPK
 npm ci
 npx expo run:ios       # or: npx expo run:android
 ```
@@ -79,4 +79,4 @@ LYNE is built with Expo and React Native. Pull requests are welcome — for big 
 
 ## License
 
-[MIT](LICENSE) © LYNE. You're free to use and change the code, as long as you keep the copyright notice.
+[MIT](LICENSE). This project retains the original license and attribution; see the LICENSE file.
